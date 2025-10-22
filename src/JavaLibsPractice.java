@@ -17,7 +17,7 @@ public class JavaLibsPractice {
         String middleMessage = "Gracias por responder, vamos por la historia";
         JOptionPane.showMessageDialog(null,middleMessage);
         String history = "Habia una vez, una brujita que queria hacer muchas pociones n\\para crear cosas nuevas. Pero era muy mala para saber la cantidad que n\\de ingredientes que debia poner. Para hacer sus pociones, tenia un dado n\\y siempre lo lanzaba para saber que cantidad poner: ";
-        String
+
         System.out.println(name);
         System.out.println(numSuerte);
         System.out.println(precio);
